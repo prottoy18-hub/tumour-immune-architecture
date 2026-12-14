@@ -1,0 +1,68 @@
+{
+  "source_md5": "c704430733435c8866438362edec4274",
+  "source_doi": "10.5281/zenodo.20621983",
+  "source_article": "10.1038/s41586-019-1876-x",
+  "n_cells": 285851,
+  "n_patients": 100,
+  "tnbc_n": 18,
+  "phenotype_mapping": {
+    "immune": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "epithelial": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "other": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  "seed": 20261213,
+  "primary_radius_basel_coordinate_units": 39.0625,
+  "alternative_radius": 50,
+  "mibi_calibration_assumptions": [
+    0.390625,
+    0.5
+  ],
+  "imc_calibration_assumption": 1,
+  "permutations_per_tissue": 99,
+  "checks": {
+    "basel_metadata.csv.gz": true,
+    "marker_audit.csv": true,
+    "basel_patient_metrics.csv": "numeric match (1e-9 tolerance)",
+    "survival_model_fit.csv": "numeric match (1e-9 tolerance)",
+    "survival_coefficients.csv": "numeric match (1e-9 tolerance)",
+    "survival_cv_folds.csv": "numeric match (1e-9 tolerance)"
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "statsmodels": "0.14.6"
+  }
+}

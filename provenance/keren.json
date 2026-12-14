@@ -1,0 +1,26 @@
+{
+  "source": "TNBC_shareCellData.zip",
+  "sha256": "5ccb0a52ca8686490ce8c9a36900eefa77f2942a456bfe856f4e4aeb32bbe633",
+  "raw_rows": 201656,
+  "raw_sample_ids": 43,
+  "eligible_samples": 40,
+  "eligible_cells": 197678,
+  "area_mismatches": 0,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "tifffile": "2026.5.15",
+  "radii_px": [
+    25,
+    50,
+    100,
+    200
+  ],
+  "classification_codes": {
+    "0": "Mixed",
+    "1": "Compartmentalized",
+    "2": "Cold"
+  }
+}

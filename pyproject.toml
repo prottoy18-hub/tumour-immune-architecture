@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tumour-immune-architecture"
+version = "0.1.0"
+description = "Quantitative cross-platform tumour–immune spatial architecture"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Fahad Fardin"}]
+license = "MIT"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.1,<3", "scipy>=1.11,<2"]
+[project.optional-dependencies]
+research = ["scikit-learn>=1.4,<2", "statsmodels>=0.14,<1", "tifffile>=2024.1", "matplotlib>=3.8,<4"]
+[project.scripts]
+tumourimmune = "tumourimmune.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

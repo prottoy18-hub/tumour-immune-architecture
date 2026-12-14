@@ -1,0 +1,9 @@
+image_id,cell_id,x,y,phenotype
+synthetic_A,1,0,0,immune
+synthetic_A,2,0,1,tumour
+synthetic_A,3,1,0,tumour
+synthetic_A,4,8,8,other
+synthetic_B,1,0,0,immune
+synthetic_B,2,0,1,immune
+synthetic_B,3,9,9,tumour
+synthetic_B,4,9,10,tumour
